@@ -1,25 +1,50 @@
 # CS461: Data Science Dataset Resources (Ashesi University)
 
-This repository hosts the synthetic institutional analytics datasets used across the Ashesi University CS461: Data Science sequence (PROSIT 1 through PROSIT 3 and the Final Project, "Bringing It All Together").
+This repository hosts the synthetic institutional analytics datasets used across the Ashesi University CS461: Data Science course sequence (PROSIT 1 through PROSIT 3 and the Final Project, "Bringing It All Together").
 
-All records are synthetic and share `student_id` (an 8-digit numeric identifier) as the join key across tables.
+**Synthetic Data Notice:** 100% of records in this repository (student names, 8-digit IDs, admissions scores, course grades, engagement metrics, and judicial records) are synthetically generated for teaching and reproducibility. No real student data is included.
 
-## Directory Layout
+## Which Files Should You Use?
 
-| Path | Assignment | Rows x Columns | Description |
+- **External visitors exploring the full dataset:** Start with [`final_project/`](final_project/). It contains the complete extended version of the data (student records, transcripts, admissions, and judicial records).
+- **CS461 Final Project students:** Use [`final_project/`](final_project/) or download all five Final Project files in one zip from the [latest GitHub Release](https://github.com/e-c-centric/data-science-prosit-resources/releases/latest).
+- **CS461 PROSIT 2 and PROSIT 3 notebooks:** Use the three root files (`master_dataset.csv`, `transcripts.csv`, `data_dictionary.md`). They remain at the repository root so existing notebooks continue to run without changing URLs.
+
+## Repository Structure
+
+```text
+data-science-prosit-resources/
+├── README.md                              # Repository guide and quick-start examples
+├── data_dictionary.md                     # Schema reference for PROSIT 2 & 3 root tables
+├── master_dataset.csv                     # PROSIT 2 & 3 student table (3,500 x 51)
+├── transcripts.csv                        # PROSIT 2 & 3 course records (91,398 x 15)
+└── final_project/
+    ├── README.md                          # Final Project overview, schema deltas, and join guide
+    ├── data_dictionary.md                 # Full Final Project data dictionary and leakage/ethics notes
+    ├── master_dataset_extended.csv        # Extended student table (3,500 x 55)
+    ├── transcripts_extended.csv           # Extended course records (91,398 x 15)
+    ├── admissions.csv                     # Pre-matriculation admissions records (3,500 x 21)
+    └── ajc_records.csv                    # Ashesi Judicial Council case records (224 x 7)
+```
+
+## Table Inventory and Join Keys
+
+All tables use `student_id` (an 8-digit numeric identifier) as the primary join key.
+
+| Path | Scope | Rows x Columns | Notes |
 | :--- | :--- | :--- | :--- |
-| `master_dataset.csv` | PROSIT 2 & PROSIT 3 | 3,500 x 51 | Student-level demographic, academic, engagement, support, and outcome variables. |
-| `transcripts.csv` | PROSIT 2 & PROSIT 3 | 91,398 x 15 | Course-level records with grades, units, semester GPA, and academic standing. |
-| `data_dictionary.md` | PROSIT 2 & PROSIT 3 | - | Field definitions, data types, and missing-value counts for the root tables. |
-| `final_project/master_dataset_extended.csv` | Final Project | 3,500 x 55 | Preserves all 51 columns from `master_dataset.csv` plus `initial_math_track`, `initial_major`, `major_changed_flag`, and `major_change_semester`. |
-| `final_project/transcripts_extended.csv` | Final Project | 91,398 x 15 | Course-level transcript records updated to reflect `College Algebra` gateway math placements for 187 students. |
-| `final_project/admissions.csv` | Final Project | 3,500 x 21 | Pre-matriculation admissions records (high school tier, curriculum, intended major, math placement, subject scores, essay/interview scores, entry index). |
-| `final_project/ajc_records.csv` | Final Project | 224 x 7 | Ashesi Judicial Council (AJC) case records across 213 unique students (6.1% of the cohort). |
-| `final_project/data_dictionary.md` | Final Project | - | Complete field definitions, schema changes, and leakage/ethics notes for the four Final Project tables. |
+| `master_dataset.csv` | PROSIT 2 & 3 | 3,500 x 51 | One row per student (demographics, academics, engagement, support, outcomes). |
+| `transcripts.csv` | PROSIT 2 & 3 | 91,398 x 15 | One row per student-course-semester record. |
+| `data_dictionary.md` | PROSIT 2 & 3 | - | Column types and missing-value counts for the root CSVs. |
+| `final_project/master_dataset_extended.csv` | Final Project | 3,500 x 55 | Adds `initial_math_track`, `initial_major`, `major_changed_flag`, and `major_change_semester`. |
+| `final_project/transcripts_extended.csv` | Final Project | 91,398 x 15 | Updates 187 Year I gateway math rows to `College Algebra`. |
+| `final_project/admissions.csv` | Final Project | 3,500 x 21 | 1-to-1 with `master_dataset_extended.csv` on `student_id`. |
+| `final_project/ajc_records.csv` | Final Project | 224 x 7 | Covers 213 unique students (6.1% of cohort). Always use a **LEFT JOIN** on `student_id` so students with zero cases are retained. |
+| `final_project/data_dictionary.md` | Final Project | - | Full schema reference and temporal leakage / ethics guidance. |
 
 ## Quick Start (Final Project in Python)
 
-You can load the four Final Project CSVs directly from GitHub in Python using `pandas`. Because `ajc_records.csv` only includes students with at least one recorded case, use a `LEFT JOIN` on `student_id` when merging onto `master_dataset_extended.csv` so all 3,500 students (including those with zero AJC cases) are kept.
+Load all four Final Project CSVs directly from GitHub in Python using `pandas` and aggregate `ajc_records.csv` before a `LEFT JOIN` onto `master_dataset_extended.csv`:
 
 ```python
 import pandas as pd
@@ -50,7 +75,8 @@ students = (
 )
 ```
 
-## Documentation and One-Click Download
+## Documentation and Downloads
 
-- Read the Final Project schema and modeling notes in [`final_project/data_dictionary.md`](final_project/data_dictionary.md).
-- Download all five Final Project files together as a single archive from the [latest GitHub Release](https://github.com/e-c-centric/data-science-prosit-resources/releases/latest).
+- **PROSIT 2 & 3 data dictionary:** [`data_dictionary.md`](data_dictionary.md)
+- **Final Project guide & data dictionary:** [`final_project/README.md`](final_project/README.md) and [`final_project/data_dictionary.md`](final_project/data_dictionary.md)
+- **One-click Final Project zip download:** [Latest GitHub Release](https://github.com/e-c-centric/data-science-prosit-resources/releases/latest)

@@ -1,0 +1,13 @@
+# Local staging and release archives
+final/
+*.zip
+
+# Data generation scripts (kept private)
+extend_prosit_dataset.py
+
+# Python and OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
