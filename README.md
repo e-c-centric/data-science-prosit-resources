@@ -4,20 +4,22 @@ This repository hosts the synthetic institutional analytics datasets used across
 
 **Synthetic Data Notice:** 100% of records in this repository (student names, 8-digit IDs, admissions scores, course grades, engagement metrics, and judicial records) are synthetically generated for teaching and reproducibility. No real student data is included.
 
-## Which Files Should You Use?
+## Which Folder Should You Use?
 
 - **External visitors exploring the full dataset:** Start with [`final_project/`](final_project/). It contains the complete extended version of the data (student records, transcripts, admissions, and judicial records).
 - **CS461 Final Project students:** Use [`final_project/`](final_project/) or download all five Final Project files in one zip from the [latest GitHub Release](https://github.com/e-c-centric/data-science-prosit-resources/releases/latest).
-- **CS461 PROSIT 2 and PROSIT 3 notebooks:** Use the three root files (`master_dataset.csv`, `transcripts.csv`, `data_dictionary.md`). They remain at the repository root so existing notebooks continue to run without changing URLs.
+- **CS461 PROSIT 2 and PROSIT 3:** Use [`prosit_2_3/`](prosit_2_3/). Older notebooks referencing the original root URLs can fetch from the [`v1.0-prosit-2-3`](https://github.com/e-c-centric/data-science-prosit-resources/tree/v1.0-prosit-2-3) tag.
 
 ## Repository Structure
 
 ```text
 data-science-prosit-resources/
 ├── README.md                              # Repository guide and quick-start examples
-├── data_dictionary.md                     # Schema reference for PROSIT 2 & 3 root tables
-├── master_dataset.csv                     # PROSIT 2 & 3 student table (3,500 x 51)
-├── transcripts.csv                        # PROSIT 2 & 3 course records (91,398 x 15)
+├── prosit_2_3/
+│   ├── README.md                          # PROSIT 2 & 3 overview and loading snippet
+│   ├── data_dictionary.md                 # Schema reference for PROSIT 2 & 3 tables
+│   ├── master_dataset.csv                 # Student-level table (3,500 x 51)
+│   └── transcripts.csv                    # Course-level records (91,398 x 15)
 └── final_project/
     ├── README.md                          # Final Project overview, schema deltas, and join guide
     ├── data_dictionary.md                 # Full Final Project data dictionary and leakage/ethics notes
@@ -33,9 +35,9 @@ All tables use `student_id` (an 8-digit numeric identifier) as the primary join 
 
 | Path | Scope | Rows x Columns | Notes |
 | :--- | :--- | :--- | :--- |
-| `master_dataset.csv` | PROSIT 2 & 3 | 3,500 x 51 | One row per student (demographics, academics, engagement, support, outcomes). |
-| `transcripts.csv` | PROSIT 2 & 3 | 91,398 x 15 | One row per student-course-semester record. |
-| `data_dictionary.md` | PROSIT 2 & 3 | - | Column types and missing-value counts for the root CSVs. |
+| `prosit_2_3/master_dataset.csv` | PROSIT 2 & 3 | 3,500 x 51 | One row per student (demographics, academics, engagement, support, outcomes). |
+| `prosit_2_3/transcripts.csv` | PROSIT 2 & 3 | 91,398 x 15 | One row per student-course-semester record. |
+| `prosit_2_3/data_dictionary.md` | PROSIT 2 & 3 | - | Column types and missing-value counts for the PROSIT 2 & 3 CSVs. |
 | `final_project/master_dataset_extended.csv` | Final Project | 3,500 x 55 | Adds `initial_math_track`, `initial_major`, `major_changed_flag`, and `major_change_semester`. |
 | `final_project/transcripts_extended.csv` | Final Project | 91,398 x 15 | Updates 187 Year I gateway math rows to `College Algebra`. |
 | `final_project/admissions.csv` | Final Project | 3,500 x 21 | 1-to-1 with `master_dataset_extended.csv` on `student_id`. |
@@ -77,6 +79,6 @@ students = (
 
 ## Documentation and Downloads
 
-- **PROSIT 2 & 3 data dictionary:** [`data_dictionary.md`](data_dictionary.md)
+- **PROSIT 2 & 3 guide & data dictionary:** [`prosit_2_3/README.md`](prosit_2_3/README.md) and [`prosit_2_3/data_dictionary.md`](prosit_2_3/data_dictionary.md)
 - **Final Project guide & data dictionary:** [`final_project/README.md`](final_project/README.md) and [`final_project/data_dictionary.md`](final_project/data_dictionary.md)
 - **One-click Final Project zip download:** [Latest GitHub Release](https://github.com/e-c-centric/data-science-prosit-resources/releases/latest)

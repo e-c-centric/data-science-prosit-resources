@@ -14,10 +14,10 @@ All records are synthetic and share `student_id` (an 8-digit numeric identifier)
 | `ajc_records.csv` | 224 x 7 | One AJC case | Ashesi Judicial Council (AJC) case records across 213 unique students (6.1% of the cohort). |
 | `data_dictionary.md` | - | Documentation | Complete column definitions, data types, missing-value counts, and leakage/ethics notes. |
 
-## Changes From the Root PROSIT 2 and PROSIT 3 Datasets
+## Changes From the PROSIT 2 and PROSIT 3 Datasets
 
-1. **`master_dataset_extended.csv` (51 -> 55 columns):** Keeps all 51 columns from `../master_dataset.csv` verbatim and adds `initial_math_track`, `initial_major`, `major_changed_flag`, and `major_change_semester`.
-2. **`transcripts_extended.csv` (91,398 rows):** Keeps the same 15-column schema as `../transcripts.csv` and updates the earliest Year I gateway math course to `College Algebra` across 187 rows.
+1. **`master_dataset_extended.csv` (51 -> 55 columns):** Keeps all 51 columns from [`../prosit_2_3/master_dataset.csv`](../prosit_2_3/master_dataset.csv) verbatim and adds `initial_math_track`, `initial_major`, `major_changed_flag`, and `major_change_semester`.
+2. **`transcripts_extended.csv` (91,398 rows):** Keeps the same 15-column schema as [`../prosit_2_3/transcripts.csv`](../prosit_2_3/transcripts.csv) and updates the earliest Year I gateway math course to `College Algebra` across 187 rows.
 3. **New tables:** Adds `admissions.csv` (pre-matriculation data for all 3,500 students) and `ajc_records.csv` (224 judicial cases for 213 students).
 
 ## Table Relationships (`student_id`)
