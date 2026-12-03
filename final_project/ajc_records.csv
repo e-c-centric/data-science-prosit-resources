@@ -1,0 +1,225 @@
+case_id,student_id,academic_year,semester,misconduct_type,verdict,sanction
+AJC-0001,10042022,2019,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0002,10342022,2021,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0003,10452022,2019,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0004,10552022,2019,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0005,10732022,2021,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0006,11382022,2020,Semester 2,Academic Misconduct,Guilty,Semester Suspension
+AJC-0007,11382022,2018,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0008,11432022,2019,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0009,11432022,2021,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0010,11512022,2021,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0011,11572022,2021,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0012,11792022,2021,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0013,11792022,2019,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0014,11952022,2021,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0015,12112022,2019,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0016,12312022,2020,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0017,12462022,2019,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0018,12582022,2021,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0019,12602022,2019,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0020,12662022,2018,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0021,12732022,2019,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0022,12772022,2019,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0023,12892022,2018,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0024,13412022,2019,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0025,13422022,2021,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0026,13612022,2020,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0027,13942022,2018,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0028,14162023,2019,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0029,14232023,2019,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0030,14402023,2022,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0031,14412023,2021,Semester 2,Social Misconduct,Guilty,Community Service / Probation
+AJC-0032,14862023,2020,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0033,14872023,2020,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0034,14902023,2019,Semester 2,Academic Misconduct,Guilty,Semester Suspension
+AJC-0035,15072023,2020,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0036,15082023,2022,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0037,15452023,2023,Semester 1,Social Misconduct,Guilty,Residence Hall Suspension
+AJC-0038,15592023,2020,Semester 1,Social Misconduct,Guilty,Written Warning
+AJC-0039,15732023,2019,Semester 2,Social Misconduct,Guilty,Residence Hall Suspension
+AJC-0040,15752023,2022,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0041,16032023,2023,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0042,16092023,2020,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0043,16122023,2022,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0044,16202023,2022,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0045,16422023,2021,Semester 1,Social Misconduct,Guilty,Residence Hall Suspension
+AJC-0046,16512023,2021,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0047,16562023,2019,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0048,17122023,2021,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0049,17122023,2021,Semester 2,Social Misconduct,Guilty,Community Service / Probation
+AJC-0050,17332023,2022,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0051,17402023,2022,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0052,17422023,2019,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0053,17632023,2019,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0054,17732023,2019,Semester 2,Academic Misconduct,Guilty,Semester Suspension
+AJC-0055,17852023,2022,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0056,17922023,2021,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0057,17942023,2021,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0058,18322024,2022,Realignment Semester,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0059,18522024,2022,Realignment Semester,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0060,18572024,2022,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0061,18642024,2021,Semester 1,Social Misconduct,Guilty,Residence Hall Suspension
+AJC-0062,18742024,2022,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0063,18862024,2025,Semester 3,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0064,19082024,2023,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0065,19092024,2020,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0066,19112024,2021,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0067,19172024,2020,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0068,19272024,2020,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0069,19352024,2023,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0070,19402024,2022,Realignment Semester,Social Misconduct,Guilty,Community Service / Probation
+AJC-0071,19592024,2022,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0072,19632024,2022,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0073,20052024,2023,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0074,20172024,2020,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0075,20432024,2020,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0076,20532024,2020,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0077,20562024,2021,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0078,20562024,2022,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0079,20752024,2020,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0080,20942024,2020,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0081,21242024,2023,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0082,21472024,2022,Realignment Semester,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0083,21602024,2022,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0084,21772024,2020,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0085,21782024,2021,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0086,21822024,2020,Semester 1,Social Misconduct,Guilty,Residence Hall Suspension
+AJC-0087,21852024,2021,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0088,21912024,2022,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0089,22982025,2023,Realignment Semester,Social Misconduct,Guilty,Written Warning
+AJC-0090,23332025,2023,Realignment Semester,Social Misconduct,Guilty,Written Warning
+AJC-0091,23772025,2023,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0092,23812025,2021,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0093,24022025,2021,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0094,24122025,2023,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0095,24242025,2023,Realignment Semester,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0096,24412025,2021,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0097,24712025,2023,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0098,24822025,2023,Realignment Semester,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0099,24852025,2023,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0100,24942025,2021,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0101,25282025,2022,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0102,25362025,2021,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0103,25592025,2022,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0104,25652025,2021,Semester 1,Social Misconduct,Guilty,Written Warning
+AJC-0105,25712025,2021,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0106,25792025,2024,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0107,25932025,2023,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0108,25962025,2023,Realignment Semester,Academic Misconduct,Guilty,Semester Suspension
+AJC-0109,25982025,2021,Semester 2,Social Misconduct,Guilty,Community Service / Probation
+AJC-0110,25992025,2024,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0111,26042025,2021,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0112,26202025,2021,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0113,26332025,2022,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0114,26382025,2023,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0115,26652025,2023,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0116,26712025,2024,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0117,26712025,2023,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0118,26812025,2021,Semester 2,Social Misconduct,Guilty,Community Service / Probation
+AJC-0119,26822025,2021,Semester 1,Social Misconduct,Guilty,Written Warning
+AJC-0120,26982025,2021,Semester 1,Social Misconduct,Guilty,Written Warning
+AJC-0121,26992025,2023,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0122,26992025,2024,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0123,27012025,2021,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0124,27142025,2023,Semester 2,Academic Misconduct,Guilty,Semester Suspension
+AJC-0125,27152025,2022,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0126,27152025,2023,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0127,27202025,2022,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0128,27232025,2024,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0129,27322026,2023,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0130,27372026,2022,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0131,27562026,2022,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0132,27692026,2024,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0133,27742026,2024,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0134,27922026,2022,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0135,27922026,2024,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0136,28222026,2022,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0137,28272026,2023,Realignment Semester,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0138,28352026,2023,Semester 1,Social Misconduct,Guilty,Residence Hall Suspension
+AJC-0139,28392026,2024,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0140,28422026,2023,Semester 2,Social Misconduct,Guilty,Community Service / Probation
+AJC-0141,28582026,2022,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0142,28762026,2024,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0143,28922026,2023,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0144,28952026,2022,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0145,28982026,2024,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0146,29142026,2022,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0147,29212026,2022,Semester 2,Academic Misconduct,Guilty,Semester Suspension
+AJC-0148,29282026,2023,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0149,29552026,2022,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0150,29752026,2025,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0151,29842026,2023,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0152,29872026,2023,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0153,30022026,2025,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0154,30072026,2022,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0155,30192026,2023,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0156,30342026,2023,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0157,30472026,2023,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0158,30472026,2025,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0159,30512026,2023,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0160,30952026,2022,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0161,31242026,2025,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0162,31242026,2024,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0163,31502026,2023,Semester 1,Social Misconduct,Guilty,Residence Hall Suspension
+AJC-0164,31662026,2022,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0165,31702026,2024,Semester 1,Social Misconduct,Guilty,Written Warning
+AJC-0166,31742026,2024,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0167,32042027,2024,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0168,32082027,2023,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0169,32132027,2023,Semester 2,Academic Misconduct,Guilty,Semester Suspension
+AJC-0170,32412027,2023,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0171,32592027,2024,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0172,32862027,2024,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0173,33152027,2024,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0174,33202027,2024,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0175,33212027,2023,Semester 1,Social Misconduct,Guilty,Written Warning
+AJC-0176,33362027,2023,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0177,33732027,2023,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0178,34192027,2023,Semester 2,Social Misconduct,Guilty,Written Warning
+AJC-0179,34232027,2024,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0180,34702027,2023,Semester 1,Social Misconduct,Guilty,Written Warning
+AJC-0181,34732027,2023,Semester 2,Social Misconduct,Guilty,Residence Hall Suspension
+AJC-0182,34882027,2024,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0183,34942027,2023,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0184,35272027,2024,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0185,35332027,2024,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0186,35502027,2023,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0187,35722027,2024,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0188,35962027,2023,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0189,36142027,2024,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0190,36572028,2024,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0191,36672028,2024,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0192,36762028,2024,Semester 2,Academic Misconduct,Guilty,Semester Suspension
+AJC-0193,36792028,2024,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0194,37162028,2024,Semester 2,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0195,37312028,2024,Semester 2,Academic Misconduct,Guilty,Semester Suspension
+AJC-0196,37492028,2024,Semester 2,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0197,37512028,2024,Semester 2,Social Misconduct,Guilty,Community Service / Probation
+AJC-0198,37732028,2024,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0199,37742028,2024,Semester 2,Social Misconduct,Guilty,Community Service / Probation
+AJC-0200,37952028,2024,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0201,38452028,2024,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0202,38752028,2024,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0203,38882028,2024,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0204,39262028,2024,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0205,39362028,2024,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0206,39442028,2024,Semester 2,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0207,39952028,2024,Semester 2,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0208,40122028,2024,Semester 2,Social Misconduct,Guilty,Community Service / Probation
+AJC-0209,41242029,2025,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0210,41652029,2025,Semester 1,Social Misconduct,Guilty,Written Warning
+AJC-0211,41922029,2025,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0212,42062029,2025,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0213,42422029,2025,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0214,42462029,2025,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0215,42652029,2025,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0216,42722029,2025,Semester 1,Social Misconduct,Guilty,Community Service / Probation
+AJC-0217,43232029,2025,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0218,43712029,2025,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
+AJC-0219,43722029,2025,Semester 1,Academic Misconduct,Guilty,Warning & Ethics Workshop
+AJC-0220,43822029,2025,Semester 1,Academic Misconduct,Not Guilty,None (Cleared)
+AJC-0221,44022029,2025,Semester 1,Academic Misconduct,Guilty,Semester Suspension
+AJC-0222,44052029,2025,Semester 1,Social Misconduct,Not Guilty,None (Cleared)
+AJC-0223,44492029,2025,Semester 1,Social Misconduct,Guilty,Written Warning
+AJC-0224,44832029,2025,Semester 1,Academic Misconduct,Guilty,Grade Penalty (E in Course)
